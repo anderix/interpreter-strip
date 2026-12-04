@@ -1,4 +1,4 @@
-# Interpreter Strip — German Practice
+# Interpreter Strip: German Practice
 
 A single-page web guide that helps a Scout or adult leader prepare for the four
 requirements of the Scouting America Interpreter strip in German.
@@ -15,7 +15,7 @@ from the written word.
 
 Three of the four requirements need a live witness: a counselor has to hear the
 conversation, hear the translated address, and read the letter. This guide does
-not certify anyone and does not pretend to. It is preparation scaffolding —
+not certify anyone and does not pretend to. It is preparation scaffolding:
 prompts, drills, and reference answers the learner reveals only after their own
 attempt, plus a head start on the vocabulary English speakers already half-know.
 
@@ -23,16 +23,16 @@ The views are an overview of the requirements, a Patterns course that teaches
 high-yield rules for reading German above an A1 level, a conversation prep with
 topic cards and a five-minute timer, speeches to translate with references, a
 letter module with German conventions and a model, and 200-word translation
-drills. The four requirement sections are designed to build on each other — the
+drills. The four requirement sections are designed to build on each other: the
 conversation plants words used in the speech, the speech plants words used in the
 letter, the letter plants the format reused in the translation.
 
 ## Approach
 
 The floor is a learner who has finished an A1 class. Rather than drill vocabulary,
-the guide teaches the patterns that connect English and German — identical
+the guide teaches the patterns that connect English and German (identical
 cognates, verb cousins, the th→d and k→ch sound shifts, the small glue words,
-sound-alikes, and a few pronunciation tricks — then gives them German text built to be read
+sound-alikes, and a few pronunciation tricks), then gives them German text built to be read
 with those patterns. Most words in each passage are reachable by a taught
 pattern, a function word, or basic A1 vocabulary, with only a handful needing
 context. `tools/coverage.py` measures this against the mutual-intelligibility
